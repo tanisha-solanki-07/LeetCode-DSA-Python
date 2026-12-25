@@ -16,7 +16,7 @@ This repository contains my solutions to Data Structures and Algorithms (DSA) pr
 
 - Python
 
-📚 Topics Covered
+<!--📚 Topics Covered
 
 - Arrays
 - Strings
@@ -27,7 +27,7 @@ This repository contains my solutions to Data Structures and Algorithms (DSA) pr
 - Trees & Binary Trees
 - Graphs
 - Recursion & Backtracking
-- Dynamic Programming
+- Dynamic Programming-->
 
 📈 My Progress
 
